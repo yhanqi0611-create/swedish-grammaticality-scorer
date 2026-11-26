@@ -1,0 +1,32 @@
+# Trained models and Trainer checkpoints
+model/
+models/
+runs/
+checkpoints/
+*.safetensors
+*.bin
+training_args.bin
+
+# Built or downloaded data (rebuild with build_data.py, or download from the Hub)
+data/
+data_*/
+*.jsonl
+
+# Python / tool caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+hf_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local results
+results/
+scores.jsonl
+metrics.txt
+metrics_cpu.txt
+
+# OS
+.DS_Store
