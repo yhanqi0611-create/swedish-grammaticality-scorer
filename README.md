@@ -7,7 +7,7 @@ This repository is the code for an AI Sweden master's-thesis assignment. The **s
 | | ID |
 |---|---|
 | Hugging Face model | [`yahuqiao/swedish-grammaticality-kbbert`](https://huggingface.co/yahuqiao/swedish-grammaticality-kbbert) |
-| Hugging Face dataset | **TODO** — planned id `yahuqiao/swedish-grammaticality-scores` (not uploaded yet) |
+| Hugging Face dataset | [`yahuqiao/swedish-grammaticality-train`](https://huggingface.co/datasets/yahuqiao/swedish-grammaticality-train) |
 | GitHub account | `yhanqi0611-create` (this folder is a local repo only; it has not been pushed) |
 
 The published model has **124,691,713** parameters, under the 1.3B limit.
