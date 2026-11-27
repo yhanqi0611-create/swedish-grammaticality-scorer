@@ -167,7 +167,7 @@ python extra_metrics.py --dev data_02_graded/dev_pairs.jsonl \
   --scores dev_scores.jsonl --output extra_metrics.json
 ```
 
-`sanity_check.py` and `review_pairs.py` are optional checks (minimal definite / en-ett edits on clean toy-train sentences, and a stratified sample of DaLAJ paste-back pairs).
+`sanity_check.py` and `review_pairs.py` are optional checks (minimal definite / en-ett edits on clean toy-train sentences, and a stratified sample of DaLAJ paste-back pairs). The filled-in review of the 40 sampled pairs (seed 0, 32/40 judged acceptable as clean targets) is in [`docs/dalaj_pairs_review_40.md`](docs/dalaj_pairs_review_40.md).
 
 ## Training data in brief
 
