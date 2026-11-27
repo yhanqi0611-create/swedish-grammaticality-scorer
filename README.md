@@ -60,7 +60,7 @@ Official starter `evaluate.py` on the 120-example toy test (timing includes mode
 |---|---:|---:|---:|---:|
 | Colab Tesla T4 | 0.842 | 0.976 | 28.5 | 253 |
 | Colab CPU (Intel Xeon @ 2.00 GHz, 2 visible cores; `predict.py` uses 4 threads) | 0.842 | 0.976 | 46.8 | 154 |
-| Local 8-core CPU, model loaded from the Hub after a fresh cache | 0.842 | 0.976 | 15.8 | 455 |
+| 8-core Intel Xeon VM, model loaded from the Hub after a fresh cache | 0.842 | 0.976 | 14.6 | 493 |
 
 Held-out dev pairs (1,563 rows, 556 groups), measured after selection:
 
